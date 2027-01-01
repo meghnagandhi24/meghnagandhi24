@@ -4,6 +4,8 @@
 
 *Designing AI Systems That Reason, Retrieve and Act.*
 
+**[Explore My Engineering Portfolio →](https://meghanagandhi.pages.dev)**
+
 AI engineering professional with 14+ years of experience across enterprise software engineering, automation and AI. My work connects system architecture, hands-on implementation and experimental validation, with a focus on Generative AI, agentic systems, retrieval, machine learning and their mathematical foundations.
 
 ## Technical Expertise
